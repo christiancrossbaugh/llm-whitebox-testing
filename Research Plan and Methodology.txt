@@ -1,0 +1,87 @@
+CAP 5930 Software Metrics and Quality Assurance 
+Research Paper: Deliverable 3 (Research Plan and Methodology) 
+Christian Crosser, Jacob Henry 
+Research Design: 
+This study uses an experimental and evaluative research design to examine how 
+well large language models (LLMs) can produce white-box test cases for Python programs. 
+Test cases will be created using LLMs such as GPT-4, Claude, and CodeLlama. We will 
+analyze these test cases for their quality, coverage, and validity. Instead of conducting 
+traditional or machine learning-based experiments, we will compare results from these 
+models to findings from earlier studies in those areas [3]-[5], as well as with each other. 
+This approach is suitable because previous research has already set reliable 
+baselines for ML-based test generation and prioritization, providing metrics like code 
+coverage and accuracy. Building on these results allows the project to stay realistic while 
+still oAering new insights into LLM performance. The main goal is to evaluate how current 
+LLM capabilities match established testing standards and identify where they perform well 
+or face limitations. 
+Data / Input Sources: 
+Unfortunately, existing studies on white box test generation prior to LLM’s are 
+extremely varied regarding the code/application/libraries that are having tests written. This 
+variation extends further, with most studies found to be on diAerent programming 
+languages. As such, the experiments will use separate small to medium-sized open-source 
+Python functions and classes sourced from public repositories and educational datasets, 
+including CodeXGLUE, PyPI sample projects, and GitHub test suites. These examples 
+include common programming constructs such as loops, conditionals, recursion, and 
+exception handling. This variety will enable a meaningful evaluation of structural coverage 
+and logical correctness. 
+Reference data from earlier ML-based testing studies [3], [4] and LLM evaluations 
+[5], [6] will serve as comparison baselines. Published metrics like branch coverage and test 
+pass rate will help provide context for the results of this study. Despite diAerences in 
+programming language and code suite used for test generation, we seek to combine new 
+LLM generated test outputs with existing benchmark data to ensure that findings remain 
+relevant, consistent, and comparable to prior research.  
+Methods, Tools, and Procedures: 
+The research will follow a structured experimental process to generate and evaluate test 
+cases using multiple LLMs: 
+1. Select 3-5 Python functions that represent a range of logic patterns. 
+2. Prompt each LLM with code snippets and short documentation to produce white
+box style unit tests. 
+3. Execute the generated tests using pytest in a controlled environment. 
+4. Measure test executability, assertion validity, and statement/branch coverage using 
+coverage.py. 
+5. Compare results against reported metrics from ML and traditional testing studies, 
+as well as against each other (each LLM used will be compared). 
+All experiments will use consistent prompts and temperature settings to ensure fairness 
+and reproducibility. Alongside quantitative measurements, qualitative observations such 
+as missed edge cases or inaccurate assertions will also be recorded. This approach 
+provides a balanced understanding of LLM behavior without needing to retrain models or 
+integrate external test generation tools. 
+Evaluation Strategy: 
+Evaluation will focus on how eAectively LLMs generate executable, meaningful, and 
+diverse test cases for Python code. Quantitative metrics will include statement and branch 
+coverage, test validity (percentage of runnable tests), and assertion accuracy (correctness 
+of expected results). Qualitative analysis will examine test variety, realism, and recurring 
+error patterns. 
+Results will be compared with published baselines from traditional, machine 
+learning, and earlier LLM studies [3]-[6]. This comparison will highlight areas where LLMs 
+match or exceed earlier methods, such as faster generation or broader coverage, and 
+where they continue to face challenges like incomplete coverage or unreliable assertions. 
+Results will also highlight any diAerences with the white-box test case generation 
+proficiency of each of the LLM’s used in this study. Overall, the evaluation supports the goal 
+of determining whether LLMs can oAer practical and scalable improvements in white-box 
+test generation for modern software systems. 
+References: 
+[1] G. Fraser, M. Staats, P. McMinn, A. Arcuri, and F. Padberg, “Does automated white-box 
+test generation really help software testers?,” in Proc. Int. Symp. Software Testing and 
+Analysis (ISSTA), Lugano, Switzerland, Jul. 2013, pp. 291–301. doi: 
+10.1145/2483760.2483774. 
+[2] P. S. Mohapatra, Intelligent Assurance: Artificial Intelligence-Powered Software Testing 
+in the Modern Development Lifecycle. Deep Science Publishing, 2025. doi: 10.70593/978
+93-7185-046-9. 
+[3] C. Paduraru and M.-C. Melemciuc, “An automatic test data generation tool using 
+machine learning,” in Proc. 13th Int. Conf. Software Technologies (ICSOFT), Porto, Portugal: 
+SCITEPRESS, 2018, pp. 472–481. doi: 10.5220/0006836604720481. 
+[4] R. Lachmann, S. Schulze, M. Nieke, C. Seidl, and I. Schaefer, “System-level test case 
+prioritization using machine learning,” in Proc. 15th IEEE Int. Conf. Machine Learning and 
+Applications (ICMLA), Anaheim, CA, USA, Dec. 2016, pp. 361–368. doi: 
+10.1109/ICMLA.2016.0065. 
+[5] N. Johnsson, “An in-depth study on the utilization of large language models for test case 
+generation,” Dissertation, 2024. 
+[6] Y. S. Iznaga, “Enhancing software testing automation through large language models,” 
+2025. 
+[7] S. Nidhra, “Black box and white box testing techniques—A literature review,” Int. J. 
+Embedded Syst. Appl. (IJESA), vol. 2, no. 2, pp. 29–50, Jun. 2012. doi: 
+10.5121/ijesa.2012.2204. 
+[8] M. M. Syaikhuddin, C. Anam, A. R. Rinaldi, and M. E. B. Conoras, “Conventional 
+software testing using white box method,” KINETIK, vol. 3, no. 1, pp. 65–72, Jan. 2018. doi: 
+10.22219/kinetik.v3i1.231. 

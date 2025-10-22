@@ -1,0 +1,28 @@
+{
+  "C:\\Users\\chris\\OneDrive\\Documents\\Florida Poly\\Software Project\\experiment\\source_code\\sample_functions.py": {
+    "gpt4": {
+      "coverage": {},
+      "validity": {
+        "is_valid": true,
+        "test_count": 4,
+        "assertion_count": 11
+      }
+    },
+    "claude": {
+      "coverage": {},
+      "validity": {
+        "is_valid": true,
+        "test_count": 4,
+        "assertion_count": 11
+      }
+    },
+    "codellama": {
+      "coverage": {},
+      "validity": {
+        "is_valid": true,
+        "test_count": 4,
+        "assertion_count": 11
+      }
+    }
+  }
+}

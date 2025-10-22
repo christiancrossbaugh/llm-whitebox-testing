@@ -1,0 +1,92 @@
+Intro paragraph: 
+Research on software test generation has progressed from traditional methods to 
+machine learning and more recently large language models. Early studies on white box and 
+black box testing, outlined fundamental techniques but also noted their limitations in 
+scalability and eAectiveness. Later work examined whether automated white box testing 
+benefits practitioners in practice and explored the role of artificial intelligence in modern 
+assurance processes. Machine learning approaches advanced the field through automatic 
+test data generation and test case prioritization, improving coverage and fault detection 
+while facing challenges in adaptability and training requirements. Recent investigations 
+with large language models demonstrate strong potential for producing valid and diverse 
+tests, though questions remain regarding reliability, handling of edge cases, and 
+generalization across domains. 
+Traditional Testing Approaches Related Works: 
+Traditional testing approaches are generally categorized into black-box and white
+box techniques, each representing a distinct perspective on validating software quality. 
+Black-box testing evaluates a program based solely on inputs and outputs without access 
+to its internal implementation. Techniques such as equivalence partitioning, boundary 
+value analysis, decision tables, and state transition diagrams are commonly used to 
+minimize the number of test cases while ensuring functional coverage [7]. These methods 
+allow testers to validate system behavior from the user’s perspective and are eAective in 
+uncovering ambiguities or inconsistencies in requirements. However, they rely heavily on 
+complete and accurate specifications, which may not always be available. In contrast, 
+white-box testing requires knowledge of the internal code and focuses on ensuring that 
+control flow paths, loops, and data usage are fully exercised. Techniques such as 
+statement coverage, branch coverage, basis path testing, and data flow analysis provide 
+systematic ways to assess logic and structure [7], [8]. For example, basis path testing uses 
+f
+ low graphs and cyclomatic complexity to guarantee that all independent execution paths 
+are tested, oAering a quantitative measure of program complexity [8]. While eAective in 
+detecting logical errors and ensuring structural completeness, traditional testing 
+approaches are often criticized for their labor-intensive nature and limited scalability when 
+applied to large and complex systems. Furthermore, studies highlight that traditional 
+approaches, despite achieving strong results in code coverage, may still fail to capture real
+world fault detection eAectiveness, underscoring the need for approaches that go beyond 
+coverage metrics toward practical bug detection [7]. 
+White Box Testing Overview Related Works: 
+White-box testing evaluates the internal structure, logic, and code paths of a 
+program, ensuring correctness beyond external behavior [2]. It has historically been 
+considered a science, as it is theory-driven, as well as a craft, requiring intuition, skill, and 
+experience. Automated white-box test generation tools such as EvoSuite use search-based 
+techniques to automatically construct JUnit tests that target structural coverage criteria 
+such as branch coverage [1]. In a controlled study with 49 participants, Fraser et al. 
+compared manual versus EvoSuite-assisted testing. The study showed that automated 
+tools can achieve up to 300% higher code coverage compared to manual tests. However, 
+they did not necessarily detect more faults than human testers, highlighting a gap between 
+achieving coverage and achieving fault detection [1]. As white-box testing requires 
+suAicient skill and experience, developers often spend significant time analyzing and 
+refining tool-generated tests, which may limit long-run productivity gains. In cases where a 
+poor test suite is generated, overall eAectiveness can be reduced, misleading testers. 
+Despite promising research results, automated white-box test generation has seen limited 
+professional use, with practitioners citing that academic evaluation metrics (e.g., coverage 
+or mutation score) do not reflect real-world needs such as bug detection or maintainability 
+[1]. Future directions in the literature include improving practical fault detection and 
+exploring hybridization with AI-driven heuristics [2]. 
+ML-Driven Approaches Related Works: 
+Prior work has applied machine learning (ML) to software testing through both test 
+data generation and prioritization. Paduraru and Melemciuc developed an open-source 
+tool that uses recurrent neural networks to automatically generate new test inputs from 
+existing corpora [3]. Their approach improved coverage compared to random fuzzing and 
+supported online learning but required long training times and lacked strong comparisons 
+to other tools. Future directions included exploring autoencoders, GANs, and more user
+friendly interfaces. 
+Lachmann et al. focused instead on system-level test case prioritization, where 
+access to source code is unavailable. Using ranked support vector machines, they 
+leveraged test history and natural language descriptions to improve the order of execution 
+in regression testing [4]. Their method outperformed both random and manual prioritization 
+in academic and industrial studies but depended heavily on training data quality and 
+limited feature sets. Together, these works show the promise of ML in automating testing 
+tasks, while also underscoring challenges in scalability and adaptability—gaps that 
+motivate exploring large language models (LLMs) for white-box test generation. 
+LLMs in Software Testing Related Works: 
+Recent studies have begun to explore the use of large language models (LLMs) for 
+software test generation. Johnsson conducted one of the first in-depth examinations of 
+LLMs for automated test creation, showing that models such as GPT could generate 
+syntactically valid and logically diverse test cases [5]. The study highlighted strengths in 
+producing unit-level tests with minimal prompting but also noted frequent issues with 
+incomplete edge-case handling and hallucinated assertions. 
+Building on this, Iznaga investigated how LLMs can enhance test automation 
+pipelines more broadly [6]. The work emphasized the ability of LLMs to integrate code 
+understanding with natural language reasoning, allowing for more adaptive and context
+aware test generation. However, limitations included inconsistent code coverage and 
+challenges in maintaining reliability across diAerent software domains. These findings 
+suggest that while LLMs reduce manual eAort and improve flexibility compared to earlier 
+ML-based methods, further research is needed to address their failure modes and 
+benchmarking against traditional tools. 
+In summary, traditional and machine learning approaches have provided important 
+steps toward automating test generation and prioritization, but they remain limited by 
+scalability, training overhead, and restricted adaptability. The emergence of large language 
+models oAers a new opportunity to address these challenges by combining code 
+understanding with natural language reasoning. Building on these prior eAorts, our work 
+investigates how well LLMs can generate eAective white box test cases, with a focus on 
+coverage, reliability, and the ability to handle diverse testing scenarios.

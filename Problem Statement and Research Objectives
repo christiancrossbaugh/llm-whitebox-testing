@@ -1,0 +1,88 @@
+Problem Statement: 
+Evaluating the performance of multiple Large Language Models (LLMs) for 
+automated White-Box testing case generation compared to traditional and Machine 
+Learning (ML) approaches. 
+Background/Context: 
+Software testing is essential for ensuring the reliability and correctness of software 
+systems, but generating eAective White-Box test cases remains a diAicult and 
+resource-intensive task. Traditional test writing can often struggle with scalability 
+and complexity, while more recent Machine Learning (ML) methods require large 
+training datasets and may not generalize well across diAerent software domains. 
+LLMs are trained on massive amounts of code and natural language, which should 
+enable them to reason about program logic, generate syntactically valid code, and 
+even create diverse test scenarios with relative ease. If successful, the use of LLMs 
+could reduce the manual burden of test generation and improve coverage compared 
+to both traditional and ML-based methods. 
+Research Objectives: 
+Investigate the Capability of LLMs to Perform White-Box Test Case Generation 
+ Evaluate how eAective large language models (LLMs) like GPT-4, Claude, and 
+CodeLlama are at generating test cases that take into account the internal 
+structure, control flow, and logic of source code. 
+ Examine how various prompting strategies and code representations aAect an 
+LLM’s capability to generate valid and meaningful white-box tests. 
+Examine the Ability of LLMs to Generate Diverse Types of Tests 
+ Evaluate whether LLMs can reliably generate: 
+o Unit tests that validate individual functions or methods, 
+o Integration tests that assess interactions between components, 
+o Edge-case tests that target rare or boundary conditions. 
+ Determine the extent to which LLMs can infer required test inputs, expected 
+outputs, and execution paths from code snippets or minimal contextual 
+documentation. 
+Benchmark the Quality of LLM-Generated Test Cases Against Traditional Tools and 
+Ground Truth 
+ Compare the performance of LLM-generated test cases to those produced by 
+established white-box test generation tools (e.g., EvoSuite, Randoop, KLEE). 
+ Use standardized benchmarks and real-world open-source repositories that include 
+manually written unit tests (e.g., from Defects4J or CodeXGLUE) as ground truth. 
+ Assess and compare test cases based on: 
+o Code coverage metrics (statement, branch, path), 
+o Correctness and executability (do the tests compile, run, and assert 
+meaningful behavior?), 
+o Test diversity and redundancy (uniqueness of input values and logic paths). 
+Identify Strengths, Limitations, and Failure Modes of LLMs in White-Box Testing 
+Contexts 
+ Analyze which types of code structures (e.g., loops, recursion, conditionals, nested 
+logic) LLMs handle well or poorly during test generation. 
+ Investigate typical failure patterns such as missing edge cases, incorrect test logic, 
+overfitting to specific patterns, or hallucinated test assertions. 
+ Explore the influence of model scale, training data, and instruction tuning on white
+box test quality. 
+Research Questions: 
+Objective 1: Investigate the Capability of LLMs to Perform White-Box Test Case 
+Generation 
+ To what extent can LLMs analyze source code to generate structurally informed 
+test cases (e.g., statement, branch, or path-aware tests)? 
+ How do diAerent prompting strategies aAect the quality and completeness of 
+LLM-generated white-box test cases? 
+ Can LLMs identify internal logic constructs such as control flow branches, 
+exception handling, or recursion for targeted test generation? 
+Objective 2: Examine the Ability of LLMs to Generate Diverse Types of Tests 
+ Are LLMs able to generate syntactically and semantically valid unit tests directly 
+from source code? 
+ How eAectively can LLMs derive integration tests that cover interactions 
+between multiple functions or classes? 
+ Do LLMs generate meaningful edge-case tests that reflect boundary conditions, 
+invalid inputs, or rarely executed paths? 
+ What types of code constructs (e.g., input validation, arithmetic operations, 
+nested conditionals) are most frequently tested or omitted by LLMs? 
+Objective 3: Benchmark the Quality of LLM-Generated Test Cases Against Traditional 
+Tools and Ground Truth 
+ How does the code coverage (statement, branch, and path) of LLM-generated 
+tests compare to those from tools like EvoSuite or KLEE? 
+ How accurate and executable are LLM-generated tests when compared to 
+manually written tests in open-source repositories? 
+ How does test diversity (in terms of input values and logic paths) diAer between 
+LLMs and rule-based test generators? 
+ What level of redundancy or overfitting is observed in LLM-generated tests 
+compared to tool-generated and human-authored tests? 
+Objective 4: Identify Strengths, Limitations, and Failure Modes of LLMs in White-Box 
+Testing Contexts 
+ What are the most common types of errors or failures (e.g., incorrect assertions, 
+logic gaps, hallucinations) in LLM-generated test cases? 
+ How do diAerent LLM architectures (e.g., decoder-only vs. multi-modal models) 
+or sizes (e.g., GPT-4 vs. CodeLlama-7B) impact white-box test generation 
+quality? 
+ Are certain programming languages or paradigms (e.g., object-oriented, 
+functional, procedural) better supported by LLMs for white-box testing? 
+ How does the inclusion or exclusion of auxiliary documentation (e.g., function 
+docstrings, comments, API specs) aAect test case quality and coverage?
